@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Deathn\u0027t\\Documents\\Prog3176\\Week5Api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ECB9B7AC-4571-42CD-B916-3970F3969ACE}|Week5Api\\Week5Api.csproj|c:\\users\\deathn\u0027t\\documents\\prog3176\\week5api\\week5api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECB9B7AC-4571-42CD-B916-3970F3969ACE}|Week5Api\\Week5Api.csproj|solutionrelative:week5api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECB9B7AC-4571-42CD-B916-3970F3969ACE}|Week5Api\\Week5Api.csproj|c:\\users\\deathn\u0027t\\documents\\prog3176\\week5api\\week5api\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECB9B7AC-4571-42CD-B916-3970F3969ACE}|Week5Api\\Week5Api.csproj|solutionrelative:week5api\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Deathn\u0027t\\Documents\\Prog3176\\Week5Api\\Week5Api\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Week5Api\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Deathn\u0027t\\Documents\\Prog3176\\Week5Api\\Week5Api\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Week5Api\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T23:39:53.459Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Deathn\u0027t\\Documents\\Prog3176\\Week5Api\\Week5Api\\Program.cs",
+              "RelativeDocumentMoniker": "Week5Api\\Program.cs",
+              "ToolTip": "C:\\Users\\Deathn\u0027t\\Documents\\Prog3176\\Week5Api\\Week5Api\\Program.cs",
+              "RelativeToolTip": "Week5Api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T23:33:08.595Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
